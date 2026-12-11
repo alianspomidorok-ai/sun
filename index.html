@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Люблю тебя ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="hearts"></canvas>
+
+  <main class="card">
+    <h1 class="title">Привет, <span id="herName"></span> 💌</h1>
+
+    <p class="subtitle">
+      У меня для тебя кое-что есть. Но сначала нажми на кнопку.
+    </p>
+
+    <button id="revealBtn" class="reveal-btn">Открыть секрет ✨</button>
+
+    <section id="secret" class="secret hidden">
+      <h2 class="secret-title">Ты — самое лучшее, что случилось со мной</h2>
+
+      <div class="timer">
+        <p class="timer-label">Мы вместе уже:</p>
+        <div class="timer-grid">
+          <div class="timer-cell"><span id="days">0</span><small>дней</small></div>
+          <div class="timer-cell"><span id="hours">0</span><small>часов</small></div>
+          <div class="timer-cell"><span id="minutes">0</span><small>минут</small></div>
+          <div class="timer-cell"><span id="seconds">0</span><small>секунд</small></div>
+        </div>
+      </div>
+
+      <div class="video-wrapper">
+        <video id="loveVideo" controls playsinline>
+          <source src="media/video.mp4" type="video/mp4" />
+          Твой браузер не поддерживает видео :(
+        </video>
+      </div>
+
+      <!-- Галерея -->
+      <h2 class="gallery-title">Ты прекрасна</h2>
+      <div class="gallery">
+        <img src="media/photos/1.jpg" alt="Момент 1" loading="lazy" />
+        <img src="media/photos/2.jpg" alt="Момент 2" loading="lazy" />
+        <img src="media/photos/3.jpg" alt="Момент 3" loading="lazy" />
+        <img src="media/photos/4.jpg" alt="Момент 4" loading="lazy" />
+        <img src="media/photos/5.jpg" alt="Момент 5" loading="lazy" />
+        <img src="media/photos/6.jpg" alt="Момент 6" loading="lazy" />
+      </div>
+
+      <p class="final-text">
+        Спасибо, что ты рядом. Я тебя очень люблю ❤️
+      </p>
+
+      <!-- Музыка -->
+      <audio id="bgMusic" loop>
+        <source src="media/song.mp3" type="audio/mpeg" />
+      </audio>
+      <button id="musicToggle" class="music-toggle" aria-label="Включить/выключить музыку">
+        🎵 Включить музыку
+      </button>
+    </section>
+  </main>
+
+  <!-- Лайтбокс -->
+  <div id="lightbox" class="lightbox hidden">
+    <span id="lightboxClose" class="lightbox-close">&times;</span>
+    <img id="lightboxImg" src="" alt="Увеличенное фото" />
+  </div>
+
+  <!-- Пасхалка -->
+  <div id="easterEgg" class="easter-egg hidden">
+    <div class="easter-content">
+      <h2>Опа</h2>
+      <p>А я тебя люблю ❤️<br>Понимаешь?</p>
+      <button id="closeEgg">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
